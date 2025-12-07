@@ -1,6 +1,6 @@
 
 /* New Things Every Day — Day 60 */
-/* Generates a daily log entry with a unique identifie */
+/* Generates a daily log entry with a unique identifier */
 
 function dailyLog60() {
     const log = {
